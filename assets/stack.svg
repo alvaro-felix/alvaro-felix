@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="204" viewBox="0 0 720 204" role="img" aria-label="Stack: site/ HTML, CSS, JavaScript; api/ Node.js, Express; banco/ Supabase, PostgreSQL, SQLite; deploy/ Cloudflare Pages">
+<style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;font-size:18px;white-space:pre}.bg{fill:#f7fafd}.bar{fill:#e8eff7}.mu{fill:#5d7189}.pr{fill:#0b62a8}.bd{stroke:#c6d3e1}text{fill:#1c2b3d}@media(prefers-color-scheme:dark){.bg{fill:#0d1520}.bar{fill:#142031}.mu{fill:#7288a3}.pr{fill:#7cc4ff}.bd{stroke:#26364b}text{fill:#dbe5f1}}</style>
+<rect x=".5" y=".5" width="719" height="203" rx="10" class="bg bd"/>
+<path d="M1 40V11A10 10 0 0 1 11 1H709A10 10 0 0 1 719 11V40Z" class="bar"/>
+<text x="24" y="27" class="mu" style="font-size:15px">$ tree stack</text>
+<text x="24" y="76"><tspan class="mu">├── </tspan><tspan class="pr">site/</tspan></text><text x="190" y="76"><tspan>HTML</tspan><tspan class="mu">  ·  </tspan><tspan>CSS</tspan><tspan class="mu">  ·  </tspan><tspan>JavaScript</tspan></text>
+<text x="24" y="110"><tspan class="mu">├── </tspan><tspan class="pr">api/</tspan></text><text x="190" y="110"><tspan>Node.js</tspan><tspan class="mu">  ·  </tspan><tspan>Express</tspan></text>
+<text x="24" y="144"><tspan class="mu">├── </tspan><tspan class="pr">banco/</tspan></text><text x="190" y="144"><tspan>Supabase</tspan><tspan class="mu">  ·  </tspan><tspan>PostgreSQL</tspan><tspan class="mu">  ·  </tspan><tspan>SQLite</tspan></text>
+<text x="24" y="178"><tspan class="mu">└── </tspan><tspan class="pr">deploy/</tspan></text><text x="190" y="178"><tspan>Cloudflare Pages</tspan></text>
+</svg>
